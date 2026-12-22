@@ -664,12 +664,12 @@
       "report_date_as_yyyy_mm_dd": "2026-12-16T00:00:00.000"
     }
   ],
-  "expires_at_utc": "2026-12-24T15:22:23Z",
+  "expires_at_utc": "2026-12-25T00:35:56Z",
   "payload_sha256": "e7ed2a45044df4010c814ece9ec1f15d1dab12fad06125f89bfcacf62a3fb029",
-  "published_at_utc": "2026-12-21T15:22:23Z",
+  "published_at_utc": "2026-12-22T00:35:56Z",
   "purpose": "ATLAS_CFTC_OFFICIAL_RELAY_V1",
   "schema_version": 1,
-  "sequence": 330,
+  "sequence": 331,
   "source_endpoint": "https://publicreporting.cftc.gov/resource/jun7-fc8e.json",
   "source_mode": "PUBLIC_REPORTING_API"
 }
