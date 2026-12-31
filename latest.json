@@ -675,14 +675,27 @@
       "noncomm_positions_short_all": "43552",
       "open_interest_all": "533625",
       "report_date_as_yyyy_mm_dd": "2026-12-21T00:00:00.000"
+    },
+    {
+      "cftc_contract_market_code": "088691",
+      "comm_positions_long_all": "88900",
+      "comm_positions_short_all": "280230",
+      "contract_market_name": "GOLD",
+      "futonly_or_combined": "Combined",
+      "id": "261228088691C",
+      "market_and_exchange_names": "GOLD - COMMODITY EXCHANGE INC.",
+      "noncomm_positions_long_all": "209208",
+      "noncomm_positions_short_all": "43005",
+      "open_interest_all": "503501",
+      "report_date_as_yyyy_mm_dd": "2026-12-28T00:00:00.000"
     }
   ],
-  "expires_at_utc": "2027-01-02T19:32:02Z",
-  "payload_sha256": "9cf87926b938eab7931c66cbe0daf99047e3ec048dda44029f782290e71571d0",
-  "published_at_utc": "2026-12-30T19:32:02Z",
+  "expires_at_utc": "2027-01-03T06:22:16Z",
+  "payload_sha256": "6bf7106c72aed3af7c1ef51f3d66a94be37c85a287a76be237034d54c61dd158",
+  "published_at_utc": "2026-12-31T06:22:16Z",
   "purpose": "ATLAS_CFTC_OFFICIAL_RELAY_V1",
   "schema_version": 1,
-  "sequence": 354,
+  "sequence": 355,
   "source_endpoint": "https://publicreporting.cftc.gov/resource/jun7-fc8e.json",
   "source_mode": "PUBLIC_REPORTING_API"
 }
